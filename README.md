@@ -1,6 +1,6 @@
 <h1 align="center" font="tahoma">. ݁₊ ⊹ . ݁Hi im prynix <img src="http://dl4.glitter-graphics.net/pub/805/805904er7glfspo6.gif" alt=""> wellcome to my page.⊹ ₊ ݁.</h1>
 <p align="center">
-  <img src="https://s6.uupload.ir/files/photo_2025-09-01_18-08-42_kso0.jpg" alt="" />
+  <img src="./1.gif" alt="" width="400" />
 </p>
 <img src="https://komarev.com/ghpvc/?username=prynix-dev&label=Profile%20views&color=f0cf9f&style=flat" alt="prynix-dev profile views" />
 <h3>⋆ About me</h3>
@@ -29,8 +29,7 @@
 <br>
 <h2>⋆ GitHub Stats</h2>
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=prynix-dev&rank_icon=github&theme=slateorange&show_icons=true&hide_border=true" width="520" />
+ <img src="https://github-stats-extended.vercel.app/api?username=prynix-dev&rank_icon=github&show_icons=true&hide_border=true&bg_color=2C2C2C&title_color=FCF9DC&text_color=FCF9DC&icon_color=FCF9DC&ring_color=FCF9DC" width="400" />
   <br>
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=prynix-dev&layout=compact&theme=slateorange&hide_title=false&hide_border=false&card_width=320&langs_count=5&hide_progress=false&order=2" width="420" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=prynix-dev&layout=compact&hide_title=false&hide_border=false&card_width=320&langs_count=5&hide_progress=false&order=2&bg_color=2C2C2C&title_color=FCF9DC&text_color=FCF9DC&border_color=FCF9DC" width="300" />
 </p>
-
